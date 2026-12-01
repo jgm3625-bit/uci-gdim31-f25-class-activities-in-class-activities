@@ -35,6 +35,9 @@ The classes are like the training manuel for wizards. Within the class, it has a
 - I planned out by writing a bubble map of what to add and code for the game.
 - The image is attached below
 https://docs.google.com/document/d/1-g1lhZz1Otd_oiuh1RkYctNiJBu-UosuYqm0xxmPYbM/edit?usp=sharing
+### W10
+- I accomplished on using how to use the animation and animator for my cat sprites
+- https://docs.google.com/drawings/d/1Pbd-wDaU75jW0NArAbOxvRiE_cB0Twy4inziM2B4PjA/edit 
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
