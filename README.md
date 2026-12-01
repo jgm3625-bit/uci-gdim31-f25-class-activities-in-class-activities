@@ -29,7 +29,12 @@ The classes are like the training manuel for wizards. Within the class, it has a
 
 ### W7
 1. In step 2, something that went wrong with the code is having a missing/incorrect method. So, I changed the transform.position to transform.translate to move the GameObject than being in place, which I coded it to move forward and back
-
+### W8
+- I planned to make a 2D game 
+- Forked and reposited the game for the Final 2D game
+- I planned out by writing a bubble map of what to add and code for the game.
+- The image is attached below
+https://docs.google.com/document/d/1-g1lhZz1Otd_oiuh1RkYctNiJBu-UosuYqm0xxmPYbM/edit?usp=sharing
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
